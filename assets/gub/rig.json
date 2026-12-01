@@ -1,0 +1,891 @@
+{
+  "version": 2,
+  "character": "gub",
+  "canvas": {
+    "width": 1024,
+    "height": 1024,
+    "stroke": {
+      "silhouette": 18,
+      "detail": 13,
+      "hair": 8
+    }
+  },
+  "appArt": "assets/gub/<state>.png",
+  "partPrefix": "assets/gub/sheet/<state>/parts/<id>.png",
+  "states": [
+    "neutral",
+    "heat",
+    "rain",
+    "storm",
+    "snow",
+    "wind",
+    "cold",
+    "fog"
+  ],
+  "zOrder": {
+    "neutral": [
+      "ear-right",
+      "ear-left",
+      "arm-right",
+      "leg-right",
+      "foot-right",
+      "leg-left",
+      "foot-left",
+      "torso",
+      "tunic",
+      "arm-left",
+      "head",
+      "eye-right",
+      "brow-right",
+      "eye-left",
+      "brow-left",
+      "nose",
+      "freckles",
+      "mouth",
+      "hair"
+    ],
+    "heat": [
+      "prop-sun",
+      "ear-right",
+      "ear-left",
+      "arm-right",
+      "leg-right",
+      "foot-right",
+      "leg-left",
+      "foot-left",
+      "torso",
+      "tunic",
+      "arm-left",
+      "head",
+      "eye-right",
+      "brow-right",
+      "eye-left",
+      "brow-left",
+      "nose",
+      "freckles",
+      "mouth",
+      "hair",
+      "fx-sweat"
+    ],
+    "rain": [
+      "ear-right",
+      "ear-left",
+      "arm-right",
+      "leg-right",
+      "foot-right",
+      "leg-left",
+      "foot-left",
+      "torso",
+      "tunic",
+      "arm-left",
+      "head",
+      "eye-right",
+      "brow-right",
+      "eye-left",
+      "brow-left",
+      "nose",
+      "freckles",
+      "mouth",
+      "hair",
+      "prop-umbrella",
+      "fx-rain"
+    ],
+    "storm": [
+      "fx-lightning",
+      "ear-right",
+      "ear-left",
+      "arm-right",
+      "leg-right",
+      "foot-right",
+      "leg-left",
+      "foot-left",
+      "torso",
+      "tunic",
+      "arm-left",
+      "head",
+      "eye-right",
+      "brow-right",
+      "eye-left",
+      "brow-left",
+      "nose",
+      "freckles",
+      "mouth",
+      "hair",
+      "prop-bucket"
+    ],
+    "snow": [
+      "ear-right",
+      "ear-left",
+      "arm-right",
+      "leg-right",
+      "foot-right",
+      "leg-left",
+      "foot-left",
+      "torso",
+      "tunic",
+      "arm-left",
+      "head",
+      "eye-right",
+      "brow-right",
+      "eye-left",
+      "brow-left",
+      "nose",
+      "freckles",
+      "mouth",
+      "hair",
+      "fx-snowfall"
+    ],
+    "wind": [
+      "fx-windlines",
+      "ear-right",
+      "ear-left",
+      "arm-right",
+      "leg-right",
+      "foot-right",
+      "leg-left",
+      "foot-left",
+      "torso",
+      "tunic",
+      "arm-left",
+      "head",
+      "eye-right",
+      "brow-right",
+      "eye-left",
+      "brow-left",
+      "nose",
+      "freckles",
+      "mouth",
+      "hair",
+      "fx-leaves"
+    ],
+    "cold": [
+      "ear-right",
+      "ear-left",
+      "arm-right",
+      "leg-right",
+      "foot-right",
+      "leg-left",
+      "foot-left",
+      "torso",
+      "tunic",
+      "arm-left",
+      "head",
+      "eye-right",
+      "brow-right",
+      "eye-left",
+      "brow-left",
+      "nose",
+      "freckles",
+      "mouth",
+      "hair",
+      "prop-scarf",
+      "fx-frost"
+    ],
+    "fog": [
+      "ear-right",
+      "ear-left",
+      "arm-right",
+      "leg-right",
+      "foot-right",
+      "leg-left",
+      "foot-left",
+      "torso",
+      "tunic",
+      "arm-left",
+      "head",
+      "eye-right",
+      "brow-right",
+      "eye-left",
+      "brow-left",
+      "nose",
+      "freckles",
+      "mouth",
+      "hair",
+      "fx-fog"
+    ]
+  },
+  "notes": [
+    "Anatomical sides: \"left\" is the character left, drawn on the right of the sheet.",
+    "Pivots are in sheet space and are the rotation origin for that part.",
+    "zOrder lists each state back to front.",
+    "Re-composing a state's parts in its zOrder must reproduce that state's flat render exactly.",
+    "assets/gub/<state>.png is what the app and the widget display."
+  ],
+  "parts": [
+    {
+      "id": "ear-right",
+      "group": "head",
+      "label": "Gub's right ear (screen left)",
+      "side": "right",
+      "screenSide": "left",
+      "pivot": {
+        "x": 354,
+        "y": 340
+      },
+      "motion": "flick",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "ear-left",
+      "group": "head",
+      "label": "Gub's left ear (screen right)",
+      "side": "left",
+      "screenSide": "right",
+      "pivot": {
+        "x": 670,
+        "y": 340
+      },
+      "motion": "flick",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "arm-right",
+      "group": "body",
+      "label": "Gub's right arm (screen left, far side of the pose)",
+      "side": "right",
+      "screenSide": "left",
+      "pivot": {
+        "x": 434,
+        "y": 594
+      },
+      "motion": "swing",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "leg-right",
+      "group": "body",
+      "label": "Gub's right leg",
+      "side": "right",
+      "screenSide": "right-of-centre",
+      "pivot": {
+        "x": 566,
+        "y": 786
+      },
+      "motion": "step",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "foot-right",
+      "group": "body",
+      "label": "Gub's right foot",
+      "side": "right",
+      "screenSide": "right",
+      "pivot": {
+        "x": 612,
+        "y": 916
+      },
+      "motion": "step",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "leg-left",
+      "group": "body",
+      "label": "Gub's left leg",
+      "side": "left",
+      "screenSide": "left-of-centre",
+      "pivot": {
+        "x": 458,
+        "y": 786
+      },
+      "motion": "step",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "foot-left",
+      "group": "body",
+      "label": "Gub's left foot",
+      "side": "left",
+      "screenSide": "left",
+      "pivot": {
+        "x": 412,
+        "y": 916
+      },
+      "motion": "step",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "torso",
+      "group": "body",
+      "label": "Torso and belly",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 616
+      },
+      "motion": "breathe",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "tunic",
+      "group": "body",
+      "label": "Tunic, drawn over the torso",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 592
+      },
+      "motion": "breathe",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "arm-left",
+      "group": "body",
+      "label": "Gub's left arm (screen right, near side of the pose)",
+      "side": "left",
+      "screenSide": "right",
+      "pivot": {
+        "x": 590,
+        "y": 594
+      },
+      "motion": "swing",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "head",
+      "group": "head",
+      "label": "Skull, cheeks and jaw",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 514,
+        "y": 604
+      },
+      "motion": "bob",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "eye-right",
+      "group": "face",
+      "label": "Gub's right eye",
+      "side": "right",
+      "screenSide": "left",
+      "pivot": {
+        "x": 443,
+        "y": 362
+      },
+      "motion": "blink",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "brow-right",
+      "group": "face",
+      "label": "Gub's right brow",
+      "side": "right",
+      "screenSide": "left",
+      "pivot": {
+        "x": 447,
+        "y": 300
+      },
+      "motion": "expression",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "eye-left",
+      "group": "face",
+      "label": "Gub's left eye",
+      "side": "left",
+      "screenSide": "right",
+      "pivot": {
+        "x": 581,
+        "y": 362
+      },
+      "motion": "blink",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "brow-left",
+      "group": "face",
+      "label": "Gub's left brow",
+      "side": "left",
+      "screenSide": "right",
+      "pivot": {
+        "x": 577,
+        "y": 300
+      },
+      "motion": "expression",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "nose",
+      "group": "face",
+      "label": "Nose, including nostrils",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 516,
+        "y": 424
+      },
+      "motion": "expression",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "freckles",
+      "group": "face",
+      "label": "Warts and freckles",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 460
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "mouth",
+      "group": "face",
+      "label": "Mouth, tusks and lower lip",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 516,
+        "y": 558
+      },
+      "motion": "talk",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "hair",
+      "group": "head",
+      "label": "Head hair and stray strands",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 230
+      },
+      "motion": "bob",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "prop-umbrella",
+      "group": "prop",
+      "label": "Leaf umbrella held above the head",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 404,
+        "y": 250
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "rain"
+      ]
+    },
+    {
+      "id": "prop-bucket",
+      "group": "prop",
+      "label": "Inverted bucket over the head",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 200
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "storm"
+      ]
+    },
+    {
+      "id": "prop-scarf",
+      "group": "prop",
+      "label": "Scarf around the neck",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 640
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "cold"
+      ]
+    },
+    {
+      "id": "prop-sun",
+      "group": "prop",
+      "label": "Sun behind the head",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 812,
+        "y": 188
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "heat"
+      ]
+    },
+    {
+      "id": "fx-rain",
+      "group": "prop",
+      "label": "Falling rain",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 300
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "rain"
+      ]
+    },
+    {
+      "id": "fx-lightning",
+      "group": "prop",
+      "label": "Lightning behind the head",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 560,
+        "y": 190
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "storm"
+      ]
+    },
+    {
+      "id": "fx-snowdrift",
+      "group": "prop",
+      "label": "Snowdrift covering the lower body",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 780
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    },
+    {
+      "id": "fx-snowfall",
+      "group": "prop",
+      "label": "Falling snow",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 500
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "snow"
+      ]
+    },
+    {
+      "id": "fx-sweat",
+      "group": "prop",
+      "label": "Sweat on the face",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 470
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "heat"
+      ]
+    },
+    {
+      "id": "fx-frost",
+      "group": "prop",
+      "label": "Frost marks and breath",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 560
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "cold"
+      ]
+    },
+    {
+      "id": "fx-windlines",
+      "group": "prop",
+      "label": "Wind streaks behind the figure",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 420
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "wind"
+      ]
+    },
+    {
+      "id": "fx-leaves",
+      "group": "prop",
+      "label": "Leaves blowing past",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 420
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "wind"
+      ]
+    },
+    {
+      "id": "fx-fog",
+      "group": "prop",
+      "label": "Fog banks across the figure",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 500
+      },
+      "motion": "none",
+      "optIn": false,
+      "states": [
+        "fog"
+      ]
+    },
+    {
+      "id": "fx-shadow",
+      "group": "prop",
+      "label": "Ground shadow, opt-in",
+      "side": "centre",
+      "screenSide": "centre",
+      "pivot": {
+        "x": 512,
+        "y": 990
+      },
+      "motion": "ground",
+      "optIn": false,
+      "states": [
+        "neutral",
+        "heat",
+        "rain",
+        "storm",
+        "snow",
+        "wind",
+        "cold",
+        "fog"
+      ]
+    }
+  ]
+}

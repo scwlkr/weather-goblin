@@ -1,0 +1,453 @@
+{
+  "rig": {
+    "id": "gub-sheet-v2",
+    "canvas": 1024,
+    "bones": {
+      "hips": [
+        512,
+        786
+      ],
+      "chest": [
+        512,
+        594
+      ],
+      "head": [
+        512,
+        590
+      ],
+      "rightShoulder": [
+        434,
+        594
+      ],
+      "leftShoulder": [
+        590,
+        594
+      ]
+    },
+    "slots": {
+      "cape": {
+        "bone": "chest",
+        "before": "torso"
+      },
+      "clasp": {
+        "bone": "chest",
+        "before": "head"
+      }
+    },
+    "attachments": {
+      "neck": [
+        512,
+        594
+      ],
+      "rightPalm": [
+        348,
+        816
+      ],
+      "leftPalm": [
+        676,
+        816
+      ]
+    }
+  },
+  "skins": {
+    "moss": {
+      "label": "Moss cape",
+      "rig": "gub-sheet-v2",
+      "attachments": [
+        {
+          "slot": "cape",
+          "drawing": "cape",
+          "fill": "#59652F",
+          "shade": "#7D8C45"
+        },
+        {
+          "slot": "clasp",
+          "drawing": "clasp",
+          "fill": "#D7A83F"
+        }
+      ]
+    },
+    "reed": {
+      "label": "Reed cape",
+      "rig": "gub-sheet-v2",
+      "attachments": [
+        {
+          "slot": "cape",
+          "drawing": "cape",
+          "fill": "#9A4F32",
+          "shade": "#6F3426"
+        },
+        {
+          "slot": "clasp",
+          "drawing": "leafClasp",
+          "fill": "#EADCA9"
+        }
+      ]
+    },
+    "sunrise": {
+      "label": "Sunrise cape",
+      "rig": "gub-sheet-v2",
+      "attachments": [
+        {
+          "slot": "cape",
+          "drawing": "cape",
+          "fill": "#704B8F",
+          "shade": "#AA80BE"
+        },
+        {
+          "slot": "clasp",
+          "drawing": "sunClasp",
+          "fill": "#E8B841"
+        }
+      ]
+    }
+  },
+  "emotions": {
+    "bashful": {
+      "label": "Bashful",
+      "gaze": [
+        -6,
+        7
+      ],
+      "browTilt": 8,
+      "mouthLift": -10
+    },
+    "curious": {
+      "label": "Curious",
+      "gaze": [
+        8,
+        -6
+      ],
+      "browTilt": -5,
+      "mouthLift": 8
+    },
+    "bright-eyed": {
+      "label": "Bright-eyed",
+      "gaze": [
+        0,
+        -4
+      ],
+      "browTilt": -10,
+      "mouthLift": 16
+    }
+  },
+  "poses": {
+    "curiousLean": {
+      "duration": 8,
+      "lean": [
+        [
+          0,
+          0
+        ],
+        [
+          0.8,
+          0
+        ],
+        [
+          1.4,
+          -0.15
+        ],
+        [
+          2.15,
+          1
+        ],
+        [
+          3.1,
+          1
+        ],
+        [
+          4.2,
+          0.12
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "angle": -4,
+      "bend": -13,
+      "shift": -12
+    }
+  },
+  "emotes": {
+    "halfWave": {
+      "duration": 8,
+      "reach": [
+        [
+          0,
+          0
+        ],
+        [
+          2.6,
+          0
+        ],
+        [
+          3,
+          0.06
+        ],
+        [
+          3.5,
+          1
+        ],
+        [
+          4.6,
+          1
+        ],
+        [
+          5.4,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "sweep": [
+        [
+          0,
+          0
+        ],
+        [
+          3.5,
+          -1
+        ],
+        [
+          3.85,
+          1
+        ],
+        [
+          4.2,
+          -0.65
+        ],
+        [
+          4.6,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "elbow": [
+        282,
+        650
+      ],
+      "wrist": [
+        223,
+        520
+      ],
+      "angle": 170,
+      "opening": 0.65
+    },
+    "bigHello": {
+      "label": "Big hello",
+      "duration": 8,
+      "reach": [
+        [
+          0,
+          0
+        ],
+        [
+          1.1,
+          0
+        ],
+        [
+          1.5,
+          0.08
+        ],
+        [
+          2.25,
+          1
+        ],
+        [
+          4.9,
+          1
+        ],
+        [
+          5.7,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "sweep": [
+        [
+          0,
+          0
+        ],
+        [
+          2.25,
+          -1
+        ],
+        [
+          2.65,
+          1
+        ],
+        [
+          3.05,
+          -1
+        ],
+        [
+          3.45,
+          1
+        ],
+        [
+          3.85,
+          -0.8
+        ],
+        [
+          4.25,
+          0.8
+        ],
+        [
+          4.9,
+          0
+        ],
+        [
+          8,
+          0
+        ]
+      ],
+      "elbow": [
+        282,
+        626
+      ],
+      "wrist": [
+        223,
+        500
+      ],
+      "angle": 170,
+      "opening": 1
+    }
+  },
+  "scenery": {
+    "pondEdge": {
+      "label": "Pond edge",
+      "drawing": "pond",
+      "water": "#91B9C5",
+      "bank": "#59652F",
+      "reeds": "#7D8C45"
+    }
+  },
+  "performances": {
+    "moss-bashful": {
+      "skin": "moss",
+      "emotion": "bashful",
+      "pose": "curiousLean",
+      "emote": "halfWave",
+      "scenery": "pondEdge",
+      "binding": {
+        "mood": "content",
+        "backgrounds": [
+          "dawn",
+          "morning",
+          "midday",
+          "afternoon"
+        ]
+      }
+    },
+    "moss-curious": {
+      "skin": "moss",
+      "emotion": "curious",
+      "pose": "curiousLean",
+      "emote": "halfWave",
+      "scenery": "pondEdge",
+      "binding": {
+        "mood": "derp",
+        "backgrounds": [
+          "dawn",
+          "morning",
+          "midday",
+          "afternoon"
+        ]
+      }
+    },
+    "reed-bashful": {
+      "skin": "reed",
+      "emotion": "bashful",
+      "pose": "curiousLean",
+      "emote": "halfWave",
+      "scenery": "pondEdge",
+      "binding": {
+        "mood": "content",
+        "backgrounds": [
+          "dusk",
+          "evening",
+          "night"
+        ]
+      }
+    },
+    "reed-curious": {
+      "skin": "reed",
+      "emotion": "curious",
+      "pose": "curiousLean",
+      "emote": "halfWave",
+      "scenery": "pondEdge",
+      "binding": {
+        "mood": "derp",
+        "backgrounds": [
+          "dusk",
+          "evening",
+          "night"
+        ]
+      }
+    },
+    "sunrise-greeting": {
+      "skin": "sunrise",
+      "emotion": "bright-eyed",
+      "pose": "curiousLean",
+      "emote": "bigHello",
+      "scenery": "pondEdge",
+      "binding": null
+    },
+    "sunrise-encore": {
+      "skin": "sunrise",
+      "emotion": "curious",
+      "pose": "curiousLean",
+      "emote": "bigHello",
+      "scenery": "pondEdge",
+      "binding": null
+    }
+  },
+  "export": {
+    "fps": 12,
+    "duration": 8,
+    "cell": 384,
+    "columns": 10,
+    "posterSeconds": 2.5
+  },
+  "drawings": {
+    "cape": "<path d=\"M435 579 Q512 612 590 579 Q663 700 723 858 L669 880 L620 853 L567 880 L512 858 L455 882 L402 853 L349 878 L301 858 Q365 697 435 579Z\" fill=\"{fill}\" stroke=\"#20231D\" stroke-width=\"18\" stroke-linejoin=\"round\"/><path d=\"M433 643 Q392 745 362 827 M591 643 Q635 745 666 830\" fill=\"none\" stroke=\"{shade}\" stroke-width=\"13\" stroke-linecap=\"round\"/>",
+    "clasp": "<path d=\"M484 640 Q512 623 540 640 L512 667Z\" fill=\"{fill}\" stroke=\"#20231D\" stroke-width=\"10\" stroke-linejoin=\"round\"/>",
+    "pond": "<ellipse cx=\"360\" cy=\"960\" rx=\"343\" ry=\"48\" fill=\"{water}\" opacity=\".7\"/><path d=\"M45 966 Q302 927 515 969 Q742 1000 984 963\" fill=\"none\" stroke=\"{bank}\" stroke-width=\"16\" stroke-linecap=\"round\"/><path d=\"M126 949 Q130 891 112 857 M142 948 Q147 889 166 873 M876 970 Q873 915 891 877 M899 968 Q914 921 932 909\" fill=\"none\" stroke=\"{reeds}\" stroke-width=\"12\" stroke-linecap=\"round\"/>",
+    "leafClasp": "<path d=\"M485 662 Q487 625 536 633 Q539 668 485 662Z\" fill=\"{fill}\" stroke=\"#20231D\" stroke-width=\"9\"/><path d=\"M490 657 L526 640\" stroke=\"#20231D\" stroke-width=\"6\" stroke-linecap=\"round\"/>",
+    "sunClasp": "<path d=\"M512 622 L520 634 L535 631 L531 646 L542 656 L526 662 L524 677 L511 669 L498 677 L496 662 L481 656 L492 646 L488 631 L503 634Z\" fill=\"{fill}\" stroke=\"#20231D\" stroke-width=\"7\" stroke-linejoin=\"round\"/><circle cx=\"512\" cy=\"650\" r=\"8\" fill=\"#FFF0AA\"/>"
+  },
+  "compatibility": {
+    "conditions": [
+      "clear",
+      "partlyCloudy"
+    ],
+    "temperatures": [
+      "57",
+      "67",
+      "77"
+    ],
+    "winds": [
+      "calm"
+    ],
+    "gags": [
+      "none"
+    ]
+  },
+  "budgets": {
+    "maxDecodedAtlasMiB": 64,
+    "maxPackagedMiB": 12
+  }
+}
