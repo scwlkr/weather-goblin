@@ -1,7 +1,5 @@
 # Weather Goblin
 
-[![Part of WLKR.SI](https://wlkr.si/badge.svg)](https://wlkr.si)
-
 Weather Goblin is an iPhone weather app and Home Screen widget starring Gub, an
 animated goblin who reacts to local weather and the time of day.
 
